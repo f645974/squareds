@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    background: #fff;
+  }
+  
+  .canvas {
+    position: absolute;
+    width: 100vw;
+    height: 56.32vw; 
+  }
+  
+  .box {
+    position: absolute;
+    background: #000;
+  }
+  
+  .b1  { left: 26.65%; top: 16.27%; width: 4.94%;  height: 13.30%; }
+  .b2  { left: 32.18%; top: 3.57%;  width: 20.13%; height: 26.00%; }
+  .b3  { left: 52.72%; top: 8.02%;  width: 9.04%;  height: 21.55%; }
+  .b4  { left: 62.18%; top: 22.44%; width: 10.54%; height: 7.13%;  }
+  .b5  { left: 25.23%; top: 30.39%; width: 18.58%; height: 18.72%; }
+  .b6  { left: 44.48%; top: 30.31%; width: 6.57%;  height: 65.16%; }
+  .b7  { left: 51.92%; top: 30.31%; width: 21.21%; height: 29.05%; }
+  .b8  { left: 26.78%; top: 50.89%; width: 17.03%; height: 21.47%; }
+  .b9  { left: 51.92%; top: 61.22%; width: 5.44%;  height: 7.80%;  }
+  .b10 { left: 58.28%; top: 61.22%; width: 14.85%; height: 7.80%;  }
+  .b11 { left: 51.76%; top: 70.80%; width: 6.95%;  height: 9.73%;  }
+  .b12 { left: 29.37%; top: 74.15%; width: 14.44%; height: 14.64%; }
+  .b13 { left: 51.76%; top: 83.06%; width: 7.28%;  height: 12.41%; }
